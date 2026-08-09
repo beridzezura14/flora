@@ -5,20 +5,20 @@ import SectionHeader from "./SectionHeader";
 
 export default function Contact() {
   return (
-    <section className="relative h-screen w-screen shrink-0 overflow-hidden bg-[#eef3df] text-[#162316]">
+    <section id="contact" className="relative min-h-screen w-full shrink-0 overflow-hidden bg-[#eef3df] text-[#162316] md:h-screen md:w-screen">
       <SectionHeader theme="light" />
 
       <div className="animate-organic-float pointer-events-none absolute -left-28 -top-28 h-80 w-80 rounded-[58%_42%_63%_37%/46%_62%_38%_54%] bg-[#efc7bd]/45" />
       <div className="pointer-events-none absolute -bottom-48 right-[20%] h-[30rem] w-[30rem] rounded-full border border-[#162316]/10" />
       <div className="animate-soft-pulse pointer-events-none absolute -bottom-32 right-[24%] h-80 w-80 rounded-full border border-[#162316]/10" />
 
-      <div className="relative z-10 grid h-full grid-cols-1 md:grid-cols-[1.05fr_0.95fr]">
+      <div className="relative z-10 grid min-h-screen grid-cols-1 md:h-full md:min-h-0 md:grid-cols-[1.05fr_0.95fr]">
         <motion.div
           initial={{ opacity: 0, x: -35 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: false, amount: 0.3 }}
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col justify-center px-8 pb-12 pt-28 md:px-20"
+          className="flex flex-col justify-center px-6 pb-10 pt-28 sm:px-8 md:px-20 md:pb-12"
         >
           <div className="mb-7 flex items-center gap-3">
             <span className="h-2.5 w-2.5 rounded-[68%_32%_58%_42%] bg-[#6c7f5d]" />
@@ -62,7 +62,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, scale: 1, x: 0 }}
           viewport={{ once: false, amount: 0.25 }}
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-          className="relative m-5 mt-24 overflow-hidden rounded-[2.5rem] bg-[#182719] p-7 text-white md:m-8 md:ml-0 md:mt-24 md:p-8 lg:p-10"
+          className="relative mx-5 mb-10 overflow-hidden rounded-[2.5rem] bg-[#182719] p-7 text-white sm:mx-8 md:m-8 md:ml-0 md:mt-24 md:p-8 lg:p-10"
         >
           <div className="animate-organic-float-reverse pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-[42%_58%_64%_36%/58%_36%_64%_42%] bg-[#d8edc8]/10" />
           <div className="animate-soft-pulse pointer-events-none absolute -bottom-20 -left-20 h-56 w-56 rounded-full bg-[#efc7bd]/10 blur-2xl" />
@@ -117,7 +117,7 @@ export default function Contact() {
             </button>
 
             <footer className="mt-6 border-t border-white/10 pt-5">
-              <div className="grid grid-cols-[1fr_auto_auto] gap-7">
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-[1fr_auto_auto] sm:gap-7">
                 <div>
                   <div className="text-sm font-black tracking-[0.3em] text-white">
                     FLORA
@@ -128,13 +128,13 @@ export default function Contact() {
                 </div>
 
                 <nav className="space-y-1.5 text-[11px] text-white/55">
-                  <a href="#" className="block transition hover:text-[#d8edc8]">
+                  <a href="#home" className="block transition hover:text-[#d8edc8]">
                     მთავარი
                   </a>
-                  <a href="#" className="block transition hover:text-[#d8edc8]">
+                  <a href="#services" className="block transition hover:text-[#d8edc8]">
                     სერვისები
                   </a>
-                  <a href="#" className="block transition hover:text-[#d8edc8]">
+                  <a href="#projects" className="block transition hover:text-[#d8edc8]">
                     პროექტები
                   </a>
                 </nav>

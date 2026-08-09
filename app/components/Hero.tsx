@@ -5,7 +5,7 @@ import SectionHeader from "./SectionHeader";
 
 export default function Hero() {
   return (
-    <section className="relative h-screen w-screen shrink-0 overflow-hidden bg-[#eef3df] text-[#162316]">
+    <section id="home" className="relative h-[100svh] w-full shrink-0 overflow-hidden bg-[#eef3df] text-[#162316] md:h-screen md:w-screen">
       <SectionHeader theme="light" />
 
       <div className="animate-soft-pulse absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#162316]/10" />
@@ -24,7 +24,7 @@ export default function Hero() {
           ბოტანიკური ბაღების სტუდია
         </motion.p>
 
-        <motion.h1 variants={{ hidden: { opacity: 0, y: 38, scale: 0.97 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } } }} className="max-w-6xl text-6xl font-caps leading-[1] tracking-[-0.08em] md:text-[5rem]">
+        <motion.h1 variants={{ hidden: { opacity: 0, y: 38, scale: 0.97 }, visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } } }} className="max-w-6xl text-5xl font-caps leading-[1] tracking-[-0.06em] sm:text-6xl md:text-[5rem] md:tracking-[-0.08em]">
           სიცოცხლით სავსე 
           <br />
           გარემო
@@ -36,13 +36,13 @@ export default function Hero() {
         </motion.p>
 
         <motion.div variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } } }} className="mt-10 flex flex-wrap justify-center gap-4">
-          <button className="rounded-full bg-[#162316] px-8 py-4 text-sm font-bold text-white transition hover:scale-105">
+          <a href="#contact" className="rounded-full bg-[#162316] px-8 py-4 text-sm font-bold text-white transition hover:scale-105">
             დაგეგმე ბაღი
-          </button>
+          </a>
 
-          <button className="rounded-full border border-[#162316]/15 bg-white/40 px-8 py-4 text-sm font-bold text-[#162316] backdrop-blur transition hover:scale-105">
+          <a href="#projects" className="rounded-full border border-[#162316]/15 bg-white/40 px-8 py-4 text-sm font-bold text-[#162316] backdrop-blur transition hover:scale-105">
             გალერეა
-          </button>
+          </a>
         </motion.div>
       </motion.div>
 
@@ -52,7 +52,7 @@ export default function Hero() {
       <FloatingCard className="bottom-24 right-28 rotate-[-6deg]" title="სეზონური" />
 
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-xs uppercase tracking-[0.35em] text-[#162316]/45">
-        გადაახვიე →
+        scroll →
       </div>
     </section>
   );

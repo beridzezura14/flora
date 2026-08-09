@@ -48,13 +48,13 @@ const seasons = [
 
 export default function CareCalendar() {
   return (
-    <section className="relative h-screen w-screen shrink-0 overflow-hidden bg-[#182719] text-white">
+    <section id="care" className="relative min-h-screen w-full shrink-0 overflow-hidden bg-[#182719] text-white md:h-screen md:w-screen">
       <SectionHeader theme="dark" />
 
       <div className="animate-soft-pulse pointer-events-none absolute -left-32 top-24 h-72 w-72 rounded-full border border-white/10" />
       <div className="animate-organic-float-reverse pointer-events-none absolute -bottom-40 right-20 h-96 w-96 rounded-[58%_42%_65%_35%/42%_58%_42%_58%] bg-[#d8edc8]/[0.05]" />
 
-      <div className="relative z-10 flex h-full flex-col justify-center px-7 pb-8 pt-24 md:px-20 md:pb-10 md:pt-28">
+      <div className="relative z-10 flex min-h-screen flex-col justify-center px-6 pb-16 pt-28 sm:px-8 md:h-full md:min-h-0 md:px-20 md:pb-10 md:pt-28">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -82,7 +82,7 @@ export default function CareCalendar() {
         </motion.div>
 
         <div className="relative mt-9 md:mt-11">
-          <div className="absolute left-[6%] right-[6%] top-5 h-px bg-white/15" />
+          <div className="absolute left-[6%] right-[6%] top-5 hidden h-px bg-white/15 md:block" />
 
           <motion.div
             initial="hidden"
@@ -92,7 +92,7 @@ export default function CareCalendar() {
               hidden: {},
               visible: { transition: { staggerChildren: 0.055 } },
             }}
-            className="grid grid-cols-2 gap-x-3 gap-y-5 md:grid-cols-4 md:gap-4"
+            className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-4 md:gap-4"
           >
             {seasons.map((season) => (
               <motion.article
@@ -110,10 +110,10 @@ export default function CareCalendar() {
                     },
                   },
                 }}
-                className="group relative pt-12"
+                className="group relative pt-0 md:pt-12"
               >
                 <span
-                  className={`absolute left-1/2 top-0 z-20 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border-4 border-[#182719] text-[11px] font-black text-[#182719] ${season.color}`}
+                  className={`absolute left-5 top-5 z-20 flex h-10 w-10 items-center justify-center rounded-full border-4 border-[#182719] text-[11px] font-black text-[#182719] md:left-1/2 md:top-0 md:-translate-x-1/2 ${season.color}`}
                 >
                   {season.number}
                 </span>

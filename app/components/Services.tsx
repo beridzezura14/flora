@@ -35,13 +35,13 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="relative h-screen w-screen shrink-0 overflow-hidden bg-[#f6efe4] text-[#162316]">
+    <section id="services" className="relative min-h-screen w-full shrink-0 overflow-hidden bg-[#f6efe4] text-[#162316] md:h-screen md:w-screen">
       <SectionHeader theme="light" />
 
       <div className="animate-organic-float pointer-events-none absolute -left-24 bottom-[-10rem] h-96 w-96 rounded-[58%_42%_35%_65%/46%_55%_45%_54%] bg-[#d8edc8]/70" />
       <div className="animate-organic-float-reverse pointer-events-none absolute -right-16 top-20 h-64 w-64 rounded-[40%_60%_66%_34%/55%_38%_62%_45%] border border-[#162316]/10" />
 
-      <div className="relative z-10 flex h-full flex-col justify-center px-8 pb-10 pt-24 md:px-20 md:pt-28">
+      <div className="relative z-10 flex min-h-screen flex-col justify-center px-6 pb-14 pt-28 sm:px-8 md:h-full md:min-h-0 md:px-20 md:pb-10 md:pt-28">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

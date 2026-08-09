@@ -10,6 +10,7 @@ import SeasonalCollection from "./components/SeasonalCollection";
 import CareCalendar from "./components/CareCalendar";
 import Contact from "./components/Contact";
 import FinalImage from "./components/FinalImage";
+import SectionHeader from "./components/SectionHeader";
 
 export default function Home() {
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -22,6 +23,8 @@ export default function Home() {
     const sectionsCount = 8;
 
     const handleWheel = (e: WheelEvent) => {
+      if (!window.matchMedia("(min-width: 768px)").matches) return;
+
       e.preventDefault();
 
       if (isScrolling.current) return;
@@ -57,11 +60,11 @@ export default function Home() {
   return (
     <main
       ref={scrollRef}
-      className="h-screen w-screen overflow-hidden bg-[#f6efe4]"
+      className="h-[100svh] w-full overflow-x-hidden overflow-y-auto bg-[#f6efe4] md:h-screen md:w-screen md:overflow-hidden"
     >
+      <SectionHeader theme="light" mobileOnly />
 
-
-      <div className="flex h-screen w-[800vw]">
+      <div className="flex min-h-screen w-full flex-col md:h-screen md:w-[800vw] md:flex-row">
         <Hero />
         <About />
         <Services />

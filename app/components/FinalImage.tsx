@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function FinalImage() {
   return (
-    <section className="relative h-screen w-screen shrink-0 overflow-hidden bg-[#182719] text-white">
+    <section id="closing" className="relative h-[100svh] w-full shrink-0 overflow-hidden bg-[#182719] text-white md:h-screen md:w-screen">
       <motion.img
         initial={{ scale: 1.08, opacity: 0.65 }}
         whileInView={{ scale: 1, opacity: 1 }}
@@ -23,7 +23,7 @@ export default function FinalImage() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: false, amount: 0.35 }}
         transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-        className="absolute inset-x-0 bottom-0 z-10 flex items-end justify-between px-8 pb-10 md:px-20 md:pb-14"
+        className="absolute inset-x-0 bottom-0 z-10 flex items-end justify-between px-6 pb-10 sm:px-8 md:px-20 md:pb-14"
       >
         <div>
           <p className="text-sm font-black tracking-[0.4em]">FLORA</p>

@@ -36,13 +36,13 @@ const plants = [
 
 export default function SeasonalCollection() {
   return (
-    <section className="relative h-screen w-screen shrink-0 overflow-hidden bg-[#efe8da] text-[#162316]">
+    <section id="collection" className="relative min-h-screen w-full shrink-0 overflow-hidden bg-[#efe8da] text-[#162316] md:h-screen md:w-screen">
       <SectionHeader theme="light" />
 
       <div className="animate-organic-float pointer-events-none absolute -left-28 bottom-[-9rem] h-80 w-80 rounded-[62%_38%_44%_56%/48%_62%_38%_52%] bg-[#d8edc8]/70" />
       {/* <div className="pointer-events-none absolute right-[8%] top-24 h-52 w-52 rounded-full border border-[#162316]/10" /> */}
 
-      <div className="relative z-10 grid h-full grid-cols-1 gap-8 px-7 pb-9 pt-24 md:grid-cols-[0.28fr_0.72fr] md:px-20 md:pb-12 md:pt-28">
+      <div className="relative z-10 grid min-h-screen grid-cols-1 gap-10 px-6 pb-20 pt-28 sm:px-8 md:h-full md:min-h-0 md:grid-cols-[0.28fr_0.72fr] md:gap-8 md:px-20 md:pb-12 md:pt-28">
         <motion.div
           initial={{ opacity: 0, x: -28 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -93,7 +93,7 @@ export default function SeasonalCollection() {
             hidden: {},
             visible: { transition: { staggerChildren: 0.055 } },
           }}
-          className="grid min-h-0 grid-cols-2 gap-3 md:grid-cols-4 md:gap-4"
+          className="grid min-h-0 grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-4 md:gap-4"
         >
           {plants.map((plant, index) => (
             <motion.article
@@ -111,7 +111,7 @@ export default function SeasonalCollection() {
                   },
                 },
               }}
-              className={`group relative min-h-0 rounded-[8rem_8rem_2rem_2rem] bg-[#182719] shadow-[0_24px_60px_rgba(22,35,22,0.12)] ${plant.className}`}
+              className={`group relative min-h-[30rem] rounded-[8rem_8rem_2rem_2rem] bg-[#182719] shadow-[0_24px_60px_rgba(22,35,22,0.12)] md:min-h-0 ${plant.className}`}
             >
               <div className="absolute inset-0 overflow-hidden rounded-[inherit]">
                 <img

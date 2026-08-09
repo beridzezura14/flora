@@ -45,7 +45,7 @@ const cards = [
 
 export default function About() {
   return (
-    <section className="relative min-h-screen w-screen shrink-0 overflow-hidden bg-[#F6EFE4] text-[#182719] md:h-screen">
+    <section id="about" className="relative min-h-screen w-full shrink-0 overflow-hidden bg-[#F6EFE4] text-[#182719] md:h-screen md:w-screen">
       {/* ჰედერს არ ვცვლით */}
       <SectionHeader theme="light" />
 
@@ -67,7 +67,7 @@ export default function About() {
               ფლორას შესახებ
             </p>
 
-            <h2 className="mt-6 font-caps text-6xl leading-[0.9] tracking-[-0.055em] sm:text-6xl">
+            <h2 className="mt-6 font-caps text-5xl leading-[0.95] tracking-[-0.04em] sm:text-6xl md:leading-[0.9] md:tracking-[-0.055em]">
               ფლორას 
               <span className="block">შესახებ</span>
             </h2>
