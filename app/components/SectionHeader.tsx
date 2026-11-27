@@ -4,11 +4,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useId, useState } from "react";
 
 const navigation = [
-  { label: "მთავარი", target: "home" },
-  { label: "ჩვენ შესახებ", target: "about" },
-  { label: "სერვისები", target: "services" },
-  { label: "პროექტები", target: "projects" },
-  { label: "კონტაქტი", target: "contact" },
+  { label: "Home", target: "home" },
+  { label: "About", target: "about" },
+  { label: "Services", target: "services" },
+  { label: "Projects", target: "projects" },
+  { label: "Collection", target: "collection" },
+  { label: "Care", target: "care" },
+  { label: "Contact", target: "contact" },
 ];
 
 export default function SectionHeader({
@@ -20,6 +22,7 @@ export default function SectionHeader({
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [hasScrolled, setHasScrolled] = useState(false);
+  const [activeSection, setActiveSection] = useState("home");
   const mobileNavId = useId();
   const color = theme === "dark" ? "text-white" : "text-[#1f2b20]";
   const navColor = theme === "dark" ? "text-white/70" : "text-[#1f2b20]/70";
@@ -29,6 +32,7 @@ export default function SectionHeader({
       : "border-[#162316]/10 bg-[#f6efe4]/95 text-[#162316]";
 
   const navigateTo = (target: string) => {
+    window.history.pushState(null, "", `#${target}`);
     document.getElementById(target)?.scrollIntoView({
       behavior: "smooth",
       block: "start",
@@ -50,6 +54,36 @@ export default function SectionHeader({
     return () => scrollContainer.removeEventListener("scroll", updateHeader);
   }, [mobileOnly]);
 
+  useEffect(() => {
+    const sections = navigation
+      .map(({ target }) => document.getElementById(target))
+      .filter((section): section is HTMLElement => Boolean(section));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (visible) {
+          const target = visible.target.id;
+          setActiveSection(target);
+
+          if (window.location.hash !== `#${target}`) {
+            window.history.replaceState(null, "", `#${target}`);
+          }
+        }
+      },
+      {
+        root: document.querySelector("main"),
+        threshold: [0.35, 0.55, 0.75],
+      },
+    );
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <header
       className={`left-0 top-0 z-50 w-full items-center justify-between px-8 md:px-20 ${
@@ -68,13 +102,13 @@ export default function SectionHeader({
           event.preventDefault();
           navigateTo("home");
         }}
-        className={`text-lg font-black tracking-[0.35em] ${color}`}
-        aria-label="მთავარ სექციაზე დაბრუნება"
+        className={`text-lg font-bold tracking-[0.35em] ${color}`}
+        aria-label="Return to the home section"
       >
         FLORA
       </a>
 
-      <nav className={`hidden items-center gap-8 text-sm font-bold md:flex ${navColor}`}>
+      <nav className={`hidden items-center gap-5 text-sm font-semibold lg:gap-7 md:flex ${navColor}`}>
         {navigation.map((item) => (
           <a
             key={item.target}
@@ -83,7 +117,12 @@ export default function SectionHeader({
               event.preventDefault();
               navigateTo(item.target);
             }}
-            className="relative whitespace-nowrap transition after:absolute after:-bottom-2 after:left-0 after:h-px after:w-0 after:bg-current after:transition-all after:duration-300 hover:after:w-full"
+            aria-current={activeSection === item.target ? "page" : undefined}
+            className={`relative whitespace-nowrap transition after:absolute after:-bottom-2 after:left-0 after:h-px after:bg-current after:transition-all after:duration-300 hover:after:w-full ${
+              activeSection === item.target
+                ? "text-current after:w-full"
+                : "after:w-0"
+            }`}
           >
             {item.label}
           </a>
@@ -100,9 +139,9 @@ export default function SectionHeader({
         } ${color}`}
         aria-expanded={menuOpen}
         aria-controls={mobileNavId}
-        aria-label={menuOpen ? "მენიუს დახურვა" : "მენიუს გახსნა"}
+        aria-label={menuOpen ? "Close menu" : "Open menu"}
       >
-        <span className="sr-only">მენიუ</span>
+        <span className="sr-only">Menu</span>
         <span className="relative h-4 w-5">
           <span
             className={`absolute left-0 top-0 h-px w-5 bg-current transition duration-300 ${
@@ -140,7 +179,10 @@ export default function SectionHeader({
                   event.preventDefault();
                   navigateTo(item.target);
                 }}
-                className="font-caps flex items-center justify-between rounded-2xl px-5 py-4 text-xl transition hover:bg-current/5"
+                aria-current={activeSection === item.target ? "page" : undefined}
+                className={`flex items-center justify-between rounded-2xl px-5 py-3 text-xl font-semibold transition hover:bg-current/5 ${
+                  activeSection === item.target ? "bg-current/5 underline underline-offset-8" : ""
+                }`}
               >
                 {item.label}
                 <span className="text-sm opacity-45">0{index + 1}</span>

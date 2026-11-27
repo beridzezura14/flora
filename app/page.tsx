@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -15,6 +15,33 @@ import SectionHeader from "./components/SectionHeader";
 export default function Home() {
   const scrollRef = useRef<HTMLDivElement>(null);
   const isScrolling = useRef(false);
+
+  useLayoutEffect(() => {
+    const targetId = window.location.hash.slice(1);
+    if (!targetId) return;
+
+    document.getElementById(targetId)?.scrollIntoView({
+      behavior: "auto",
+      block: "start",
+      inline: "start",
+    });
+  }, []);
+
+  useEffect(() => {
+    const restoreSection = () => {
+      const targetId = window.location.hash.slice(1);
+      if (!targetId) return;
+
+      document.getElementById(targetId)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+        inline: "start",
+      });
+    };
+
+    window.addEventListener("popstate", restoreSection);
+    return () => window.removeEventListener("popstate", restoreSection);
+  }, []);
 
   useEffect(() => {
     const el = scrollRef.current;

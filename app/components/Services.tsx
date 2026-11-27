@@ -6,8 +6,8 @@ import SectionHeader from "./SectionHeader";
 const services = [
   {
     number: "01",
-    title: "ბაღის დიზაინი",
-    text: "სივრცის კონცეფცია, ზონირება და მცენარეების ჰარმონიული განაწილება.",
+    title: "Garden Design",
+    text: "Spatial concepts, zoning and a harmonious arrangement of plants.",
     color: "bg-[#d8edc8]",
     image:
       "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=85",
@@ -15,8 +15,8 @@ const services = [
   },
   {
     number: "02",
-    title: "მცენარეთა სტილიზაცია",
-    text: "სახლისა და ბიზნესისთვის გარემოზე მორგებული მცენარეული კომპოზიციები.",
+    title: "Plant Styling",
+    text: "Tailored botanical compositions for homes and businesses.",
     color: "bg-[#efc7bd]",
     image:
       "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=85",
@@ -24,8 +24,8 @@ const services = [
   },
   {
     number: "03",
-    title: "სეზონური მოვლა",
-    text: "სეზონური განახლება და მოვლის მარტივი, მდგრადი გეგმა.",
+    title: "Seasonal Care",
+    text: "Seasonal renewal and a simple, sustainable care plan.",
     color: "bg-[#f1d98b]",
     image:
       "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=85",
@@ -52,21 +52,21 @@ export default function Services() {
           <div>
             <div className="mb-5 flex items-center gap-3">
               <span className="h-2.5 w-2.5 rounded-[70%_30%_65%_35%] bg-[#6c7f5d]" />
-              <p className="font-caps text-xs uppercase tracking-[0.3em] text-[#6c7f5d]">
-                რას ვქმნით
+              <p className="text-xs uppercase tracking-[0.3em] text-[#6c7f5d]">
+                What We Create
               </p>
             </div>
-            <h2 className="max-w-3xl text-5xl font-caps leading-[1] tracking-[-0.06em] md:text-6xl">
-              ცარიელი სივრციდან
+            <h2 className="max-w-3xl text-5xl leading-[1] tracking-[-0.06em] md:text-6xl">
+              From Empty Space
               <span className="block text-[#6c7f5d]">
-                სიცოცხლით სავსე ბაღამდე.
+                To a Living Garden.
               </span>
             </h2>
           </div>
 
           <p className="max-w-lg text-base leading-7 text-[#5d6a54] md:pb-2 md:text-lg md:leading-8">
-            იდეიდან ყოველდღიურ მოვლამდე — ვქმნით ბუნებრივ სივრცეებს, რომლებიც
-            სეზონებთან ერთად იზრდება და იცვლება.
+            From the first idea to everyday care, we create natural spaces that
+            grow and transform with the seasons.
           </p>
         </motion.div>
 
@@ -99,13 +99,13 @@ export default function Services() {
                 <div className="absolute inset-0 bg-[#162316]/5" />
               </div>
 
-              <span className="relative flex h-10 w-10 items-center justify-center rounded-full border border-[#162316]/15 text-xs font-black tracking-[0.12em] text-[#6c7f5d]">
+              <span className="relative flex h-10 w-10 items-center justify-center rounded-full border border-[#162316]/15 text-xs font-bold tracking-[0.12em] text-[#6c7f5d]">
                 {service.number}
               </span>
 
               <div className="absolute inset-x-6 bottom-6 md:inset-x-7 md:bottom-7">
                 <span className="mb-4 block h-px w-12 bg-[#162316]/25 transition-all duration-500 group-hover:w-20" />
-                <h3 className="font-caps text-2xl md:text-3xl">
+                <h3 className="text-2xl md:text-3xl">
                 {service.title}
                 </h3>
                 <p className="mt-3 max-w-[85%] text-sm leading-6 text-[#5d6a54] md:text-[15px]">

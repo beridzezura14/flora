@@ -11,7 +11,7 @@ export default function FinalImage() {
         viewport={{ once: false, amount: 0.25 }}
         transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
         src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=2200&q=95"
-        alt="აყვავებული ბუნებრივი ბაღი"
+        alt="A flourishing natural garden"
         className="absolute inset-0 h-full w-full object-cover"
       />
 
@@ -26,15 +26,15 @@ export default function FinalImage() {
         className="absolute inset-x-0 bottom-0 z-10 flex items-end justify-between px-6 pb-10 sm:px-8 md:px-20 md:pb-14"
       >
         <div>
-          <p className="text-sm font-black tracking-[0.4em]">FLORA</p>
-          <h2 className="font-caps mt-4 max-w-3xl text-4xl leading-[0.98] tracking-[-0.04em] md:text-6xl">
-            ბუნებასთან ახლოს
+          <p className="text-sm font-bold tracking-[0.4em]">FLORA</p>
+          <h2 className="mt-4 max-w-3xl text-4xl leading-[0.98] tracking-[-0.04em] md:text-6xl">
+            Closer to Nature
           </h2>
         </div>
 
         <div className="hidden items-center gap-4 text-xs text-white/65 md:flex">
           <span className="h-px w-16 bg-white/45" />
-          <span>დასასრული</span>
+          <span>The End</span>
         </div>
       </motion.div>
     </section>

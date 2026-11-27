@@ -5,29 +5,29 @@ import SectionHeader from "./SectionHeader";
 
 const plants = [
   {
-    name: "ჰორტენზია",
-    note: "რბილი ფერი · ნახევრად ჩრდილი",
+    name: "Hydrangea",
+    note: "Soft colour · Partial shade",
     image:
       "https://images.unsplash.com/photo-1599277100479-3252d492a19a?auto=format&fit=crop&w=900&q=90",
     className: "md:translate-y-8",
   },
   {
-    name: "ლავანდა",
-    note: "არომატი · მზიანი სივრცე",
+    name: "Lavender",
+    note: "Fragrance · Sunny setting",
     image:
       "https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=900&q=90",
     className: "md:-translate-y-5",
   },
   {
-    name: "ველური ვარდი",
-    note: "ბუნებრივი ფორმა · მსუბუქი მოვლა",
+    name: "Wild Rose",
+    note: "Natural form · Easy care",
     image:
       "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=90",
     className: "md:translate-y-12",
   },
   {
-    name: "დეკორატიული ბალახი",
-    note: "ტექსტურა · ოთხივე სეზონი",
+    name: "Ornamental Grass",
+    note: "Texture · All four seasons",
     image:
       "https://images.unsplash.com/photo-1531058240690-006c446962d8?auto=format&fit=crop&w=900&q=90",
     className: "md:translate-y-1",
@@ -53,25 +53,25 @@ export default function SeasonalCollection() {
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-2.5 w-2.5 rounded-[68%_32%_58%_42%] bg-[#6c7f5d]" />
-              <p className="font-caps text-xs tracking-[0.3em] text-[#6c7f5d]">
-                სეზონური არჩევანი
+              <p className="text-xs tracking-[0.3em] text-[#6c7f5d]">
+                Seasonal Selection
               </p>
             </div>
 
-            <h2 className="font-caps max-w-sm text-5xl leading-[0.95] tracking-[-0.045em] md:text-6xl">
-              ამ სეზონის
-              <span className="block text-[#6c7f5d]">ცოცხალი ფერები</span>
+            <h2 className="max-w-sm text-5xl leading-[0.95] tracking-[-0.045em] md:text-6xl">
+              This Season&apos;s
+              <span className="block text-[#6c7f5d]">Living Colours</span>
             </h2>
 
             <p className="mt-7 max-w-xs text-[15px] leading-7 text-[#5d6a54]">
-              მცენარეები, რომლებიც ახლა საუკეთესო ფორმაშია — თქვენი ბაღის,
-              ტერასისა და ინტერიერისთვის.
+              Plants at their very best right now, selected for your garden,
+              terrace and interior.
             </p>
           </div>
 
           <div className="mt-8">
             <span className="text-xs font-bold tracking-[0.18em] text-[#6c7f5d]">
-              გაზაფხული · ზაფხული
+              Spring · Summer
             </span>
             <div className="mt-4 flex items-center gap-2">
               {['#d8edc8', '#efc7bd', '#f1d98b', '#8e9f7f'].map((color) => (
@@ -122,12 +122,12 @@ export default function SeasonalCollection() {
                 <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#101a11]/90" />
               </div>
 
-              <span className="absolute left-5 top-5 z-50 flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-[#182719] text-xs font-black tracking-[0.08em] text-[#d8edc8] shadow-lg">
+              <span className="absolute left-5 top-5 z-50 flex h-11 w-11 items-center justify-center rounded-full border border-white/25 bg-[#182719] text-xs font-bold tracking-[0.08em] text-[#d8edc8] shadow-lg">
                 {index + 1}
               </span>
 
               <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
-                <h3 className="font-caps text-xl text-white md:text-2xl">
+                <h3 className="text-xl text-white md:text-2xl">
                   {plant.name}
                 </h3>
                 <p className="mt-2 text-xs leading-5 text-white/55">

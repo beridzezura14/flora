@@ -6,24 +6,24 @@ import SectionHeader from "./SectionHeader";
 const projects = [
   {
     number: "01",
-    title: "ქალაქის ეზო",
-    category: "კერძო ბაღი · თბილისი",
+    title: "Urban Courtyard",
+    category: "Private Garden · Tbilisi",
     image:
       "https://images.unsplash.com/photo-1558521958-0a228e77e984?auto=format&fit=crop&w=1400&q=90",
     className: "md:col-span-7 md:row-span-2",
   },
   {
     number: "02",
-    title: "მწვანე ტერასა",
-    category: "ტერასა · ბათუმი",
+    title: "Green Terrace",
+    category: "Terrace · Batumi",
     image:
       "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=90",
     className: "md:col-span-5",
   },
   {
     number: "03",
-    title: "ველური რიტმი",
-    category: "ლანდშაფტი · კახეთი",
+    title: "Wild Rhythm",
+    category: "Landscape · Kakheti",
     image:
       "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=90",
     className: "md:col-span-5",
@@ -49,25 +49,25 @@ export default function Projects() {
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-2.5 w-2.5 rounded-[65%_35%_58%_42%] bg-[#d8edc8]" />
-              <p className="font-caps text-xs tracking-[0.3em] text-[#d8edc8]">
-                რჩეული პროექტები
+              <p className="text-xs tracking-[0.3em] text-[#d8edc8]">
+                Selected Projects
               </p>
             </div>
 
-            <h2 className="font-caps max-w-md text-[39px] leading-[1.2] tracking-[-0.04em]">
-              ბუნებასთან ერთად
-              <span className="block text-[#d8edc8]">სივრცეები შექმნილი</span>
+            <h2 className="max-w-md text-[39px] leading-[1.2] tracking-[-0.04em]">
+              Spaces Shaped
+              <span className="block text-[#d8edc8]">Together With Nature</span>
               
             </h2>
 
             <p className="mt-4 max-w-sm text-[15px] leading-7 text-white/55">
-              თითოეული ბაღი განსხვავებულ ისტორიას ჰყვება — სივრცის, სინათლისა
-              და მცენარეების ბუნებრივი დიალოგით.
+              Every garden tells a different story through the natural dialogue
+              between space, light and plants.
             </p>
           </div>
 
-          <a href="#projects" className="group mt-8 flex w-fit items-center gap-4 text-sm font-bold">
-            ყველა პროექტი
+          <a href="#projects" className="group mt-8 flex w-fit items-center gap-4 text-sm font-semibold">
+            View All Projects
             <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#d8edc8] text-lg text-[#182719] transition duration-500 group-hover:translate-x-1 group-hover:rotate-45">
               →
             </span>
@@ -109,7 +109,7 @@ export default function Projects() {
               />
               <div className="absolute inset-0 bg-gradient-to-b from-black/5 via-transparent to-black/75" />
 
-              <span className="absolute left-5 top-5 rounded-full bg-white/85 px-3 py-2 text-[10px] font-black tracking-[0.14em] text-[#182719] backdrop-blur md:left-6 md:top-6">
+              <span className="absolute left-5 top-5 rounded-full bg-white/85 px-3 py-2 text-[10px] font-bold tracking-[0.14em] text-[#182719] backdrop-blur md:left-6 md:top-6">
                 {project.number}
               </span>
 
@@ -117,7 +117,7 @@ export default function Projects() {
                 <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-white/60">
                   {project.category}
                 </p>
-                <h3 className="font-caps text-2xl text-white md:text-3xl">
+                <h3 className="text-2xl text-white md:text-3xl">
                   {project.title}
                 </h3>
               </div>

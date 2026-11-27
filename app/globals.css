@@ -1,17 +1,5 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: "caps";
-  src: url("/Fonts/caps.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-}
-
-.font-caps {
-  font-family: "caps", sans-serif;
-}
-
 @keyframes organic-float {
   0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
   50% { transform: translate3d(0, -16px, 0) rotate(5deg); }
@@ -42,6 +30,37 @@ body {
   margin: 0;
   padding: 0;
   overflow: hidden;
+}
+
+body {
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+h1,
+h2 {
+  font-weight: 800;
+  letter-spacing: -0.04em !important;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+}
+
+nav,
+nav a,
+button {
+  font-weight: 600;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
 }
 
 * {

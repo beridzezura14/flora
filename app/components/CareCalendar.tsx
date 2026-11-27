@@ -6,40 +6,40 @@ import SectionHeader from "./SectionHeader";
 const seasons = [
   {
     number: "01",
-    name: "გაზაფხული",
-    months: "მარტი — მაისი",
-    task: "დარგვა და განახლება",
-    text: "ნიადაგის მომზადება და ახალი მცენარეების დარგვა.",
+    name: "Spring",
+    months: "March — May",
+    task: "Plant & Renew",
+    text: "Prepare the soil and introduce new plants.",
     image:
       "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=90",
     color: "bg-[#d8edc8]",
   },
   {
     number: "02",
-    name: "ზაფხული",
-    months: "ივნისი — აგვისტო",
-    task: "მორწყვა და დაცვა",
-    text: "ტენიანობის კონტროლი და მცენარეების მზისგან დაცვა.",
+    name: "Summer",
+    months: "June — August",
+    task: "Water & Protect",
+    text: "Manage moisture and protect plants from intense sun.",
     image:
       "https://images.unsplash.com/photo-1471879832106-c7ab9e0cee23?auto=format&fit=crop&w=900&q=90",
     color: "bg-[#f1d98b]",
   },
   {
     number: "03",
-    name: "შემოდგომა",
-    months: "სექტემბერი — ნოემბერი",
-    task: "გასხვლა და მომზადება",
-    text: "ფორმის გასწორება და ნიადაგის სეზონური გამდიდრება.",
+    name: "Autumn",
+    months: "September — November",
+    task: "Prune & Prepare",
+    text: "Refine shapes and enrich the soil for the season.",
     image:
       "https://images.unsplash.com/photo-1509838174235-432f709c7bfd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8QXV0dW1ufGVufDB8fDB8fHww",
     color: "bg-[#efc7bd]",
   },
   {
     number: "04",
-    name: "ზამთარი",
-    months: "დეკემბერი — თებერვალი",
-    task: "დასვენება და დაგეგმვა",
-    text: "მცენარეების დაცვა და ახალი სეზონის გააზრება.",
+    name: "Winter",
+    months: "December — February",
+    task: "Rest & Plan",
+    text: "Protect plants and prepare for the new season.",
     image:
       "https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=900&q=90",
     color: "bg-[#cbd8d1]",
@@ -65,19 +65,19 @@ export default function CareCalendar() {
           <div>
             <div className="mb-5 flex items-center gap-3">
               <span className="h-2.5 w-2.5 rounded-[65%_35%_58%_42%] bg-[#d8edc8]" />
-              <p className="font-caps text-xs tracking-[0.3em] text-[#d8edc8]">
-                მოვლის კალენდარი
+              <p className="text-xs tracking-[0.3em] text-[#d8edc8]">
+                Care Calendar
               </p>
             </div>
-            <h2 className="font-caps max-w-3xl text-5xl leading-[0.95] tracking-[-0.045em] md:text-6xl">
-              ბაღის ერთი წელი
-              <span className="block text-[#d8edc8]">ოთხ სეზონად</span>
+            <h2 className="max-w-3xl text-5xl leading-[0.95] tracking-[-0.045em] md:text-6xl">
+              One Garden Year
+              <span className="block text-[#d8edc8]">In Four Seasons</span>
             </h2>
           </div>
 
           <p className="max-w-md text-[15px] leading-7 text-white/50">
-            მოვლის სწორი რიტმი ბაღს მთელი წლის განმავლობაში ჯანმრთელსა და
-            ცოცხალს ინარჩუნებს.
+            The right care rhythm keeps a garden healthy and alive throughout
+            the year.
           </p>
         </motion.div>
 
@@ -113,7 +113,7 @@ export default function CareCalendar() {
                 className="group relative pt-0 md:pt-12"
               >
                 <span
-                  className={`absolute left-5 top-5 z-20 flex h-10 w-10 items-center justify-center rounded-full border-4 border-[#182719] text-[11px] font-black text-[#182719] md:left-1/2 md:top-0 md:-translate-x-1/2 ${season.color}`}
+                  className={`absolute left-5 top-5 z-20 flex h-10 w-10 items-center justify-center rounded-full border-4 border-[#182719] text-[11px] font-bold text-[#182719] md:left-1/2 md:top-0 md:-translate-x-1/2 ${season.color}`}
                 >
                   {season.number}
                 </span>
@@ -131,7 +131,7 @@ export default function CareCalendar() {
                   </span>
 
                   <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
-                    <h3 className="font-caps text-2xl md:text-3xl">
+                    <h3 className="text-2xl md:text-3xl">
                       {season.name}
                     </h3>
                     <p className="mt-2 text-sm font-bold text-[#d8edc8]">

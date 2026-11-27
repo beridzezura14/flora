@@ -22,22 +22,22 @@ const cardVariants = {
 const cards = [
   {
     number: "01",
-    title: "დაგეგმვა",
-    text: "სივრცის გააზრება და ზუსტი დაგეგმვა",
+    title: "Plan",
+    text: "Understanding the space and planning it with precision",
     image:
       "https://images.unsplash.com/photo-1558521958-0a228e77e984?auto=format&fit=crop&w=1200&q=85",
   },
   {
     number: "02",
-    title: "გამწვანება",
-    text: "გარემოზე მორგებული მცენარეების შერჩევა",
+    title: "Plant",
+    text: "Selecting plants that naturally suit their environment",
     image:
       "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1000&q=85",
   },
   {
     number: "03",
-    title: "მოვლა",
-    text: "მოვლა, კონსულტაცია და მდგრადი განვითარება",
+    title: "Care",
+    text: "Thoughtful care, consultation and sustainable growth",
     image:
       "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=85",
   },
@@ -63,18 +63,18 @@ export default function About() {
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col justify-center"
           >
-            <p className="font-caps text-xs uppercase tracking-[0.3em] text-[#182719]/60">
-              ფლორას შესახებ
+            <p className="text-xs uppercase tracking-[0.3em] text-[#182719]/60">
+              About Flora
             </p>
 
-            <h2 className="mt-6 font-caps text-5xl leading-[0.95] tracking-[-0.04em] sm:text-6xl md:leading-[0.9] md:tracking-[-0.055em]">
-              ფლორას 
-              <span className="block">შესახებ</span>
+            <h2 className="mt-6 text-5xl leading-[0.95] tracking-[-0.04em] sm:text-6xl md:leading-[0.9] md:tracking-[-0.055em]">
+              About
+              <span className="block">Flora</span>
             </h2>
 
             <p className="mt-8 max-w-[290px] text-[15px] leading-7 text-[#162316]/65">
-              ფლორა ქმნის გააზრებულ ბაღებსა და მცენარეულ სივრცეებს, რომლებიც
-              გარემოს ბუნებრივ რიტმს, სიმშვიდესა და ინდივიდუალურ ხასიათს მატებს.
+              Flora creates thoughtful gardens and botanical spaces that bring
+              natural rhythm, calm and individual character to every setting.
             </p>
 
             <div className="mt-8 h-px w-20 bg-[#182719]/35" />
@@ -83,7 +83,7 @@ export default function About() {
               <LeafIcon />
 
               <p className="mt-5 text-sm font-semibold leading-6 text-[#182719]/80">
-                დეკორაცია, რომელიც ატმოსფეროს ქმნის.
+                Decoration that becomes atmosphere.
               </p>
             </div>
           </motion.div>
@@ -129,7 +129,7 @@ export default function About() {
                 <div className="absolute inset-x-0 bottom-0 p-6 md:p-7">
                   <div className="flex items-end justify-between gap-5">
                     <div>
-                      <h3 className="font-caps text-4xl tracking-[-0.035em] text-white lg:text-[42px]">
+                      <h3 className="text-4xl tracking-[-0.035em] text-white lg:text-[42px]">
                         {card.title}
                       </h3>
 
@@ -140,7 +140,7 @@ export default function About() {
 
                     <button
                       type="button"
-                      aria-label={`${card.title} — ვრცლად`}
+                      aria-label={`Learn more about ${card.title}`}
                       className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#D8EDC8] text-xl text-[#182719] transition duration-500 group-hover:rotate-45 group-hover:scale-110"
                     >
                       →
